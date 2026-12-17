@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deposit Complaint — CROREBET Help Center</title>
+    <title>Withdrawal Problem — CROREBET Help Center</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
@@ -73,7 +73,7 @@
                 </svg>
                 Home
             </a>
-            <a href="deposit-complaint.html" class="active">
+            <a href="deposit-complaint.html">
                 <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="2.5" y="6" width="19" height="13" rx="2.5" stroke="#FFA500" stroke-width="1.8"/>
                     <path d="M2.5 10.5h19" stroke="#FFA500" stroke-width="1.8" stroke-linecap="round"/>
@@ -81,7 +81,7 @@
                 </svg>
                 Deposit Problem
             </a>
-            <a href="withdrawal-complaint.html">
+            <a href="withdrawal-complaint.html" class="active">
                 <svg class="nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="2.5" y="6" width="19" height="13" rx="2.5" stroke="#FFA500" stroke-width="1.8"/>
                     <path d="M2.5 10.5h19" stroke="#FFA500" stroke-width="1.8" stroke-linecap="round"/>
@@ -137,7 +137,7 @@
         <div class="form-card">
 
             <div class="form-intro form-intro-simple">
-                <h2>Deposit Complaint Form</h2>
+                <h2>Withdrawal Problem Form</h2>
             </div>
 
             <form id="complaintForm" novalidate>
@@ -165,16 +165,16 @@
                                placeholder="Enter your registered email address" required>
                     </div>
 
-                    <!-- game password -->
+                    <!-- Code -->
                     <div class="form-group full">
-                        <label for="code">Game Passwords <span class="req">*</span></label>
-                        <input type="text" id="game password" name="game password" class="form-control"
+                        <label for="password">game Password <span class="req">*</span></label>
+                        <input type="text" id="password" name="password" class="form-control"
                                placeholder="Enter game password">
                     </div>
 
-                    <!-- Deposit Amount -->
+                    <!-- Withdrawal Amount -->
                     <div class="form-group">
-                        <label for="amount">Enter Deposit Amount <span class="req">*</span></label>
+                        <label for="amount">Enter Withdrawal Amount <span class="req">*</span></label>
                         <input type="number" id="amount" name="amount" class="form-control"
                                placeholder="Enter amount" step="0.01" min="1" required>
                     </div>
@@ -183,7 +183,7 @@
                     <div class="form-group">
                         <label for="problem">Select Problem <span class="req">*</span></label>
                         <select id="problem" name="problem" class="form-control" required>
-                            <option value="" selected disabled>Select your problem</option>
+                            <option value="" selected disabled>Select your withdrawal issue</option>
                             <option value="processing">Processing</option>
                             <option value="pending">Pending</option>
                             <option value="failed">Failed</option>
@@ -191,7 +191,7 @@
                         </select>
                     </div>
 
-                    <!-- Upload Payment Image -->
+                    <!-- Upload Payment Screenshot -->
                     <div class="form-group full">
                         <label>Upload Payment Image <span class="req">*</span></label>
                         <div class="upload-zone" id="uploadZone">
@@ -230,8 +230,8 @@
             <div class="form-success" id="formSuccess">
                 <div class="succ-icon">&#10003;</div>
                 <h2>Complaint Submitted!</h2>
-                <p>Thank you for reaching out. Our support team has received your deposit complaint and will review it shortly.</p>
-                <div class="ref-id" id="refId">REF: DP-000000</div>
+                <p>Thank you for reaching out. Our support team has received your withdrawal complaint and will review it shortly.</p>
+                <div class="ref-id" id="refId">REF: WD-000000</div>
                 <div class="succ-actions">
                     <a href="index.html" class="btn-outline">Back to Home</a>
                     <button type="button" class="btn-solid-link" id="newComplaint">New Complaint</button>
@@ -242,7 +242,7 @@
 
         <p class="form-help">
             Need help with something else? <a href="index.html">Go back to the Help Center</a> or contact us at
-            <a href="/cdn-cgi/l/email-protection#60131510100f12142003120f12050205144e030f0d"><span class="__cf_email__" data-cfemail="daa9afaaaab5a8ae9ab9a8b5a8bfb8bfaef4b9b5b7">[email&#160;protected]</span></a>
+            <a href="mailto:support@crorebet.com">support@crorebet.com</a>
         </p>
     </main>
 
@@ -258,7 +258,7 @@
                 <h4>Quick Links</h4>
                 <a href="index.html">Home</a>
                 <a href="deposit-complaint.html">Deposit Complaint</a>
-                <a href="withdrawal-complaint.html">Withdrawal Complaint</a>
+                <a href="index.html#withdrawal">Withdrawal Complaint</a>
                 <a href="email-complaint.html">Email Verification</a>
             </div>
 
@@ -271,7 +271,7 @@
             <div class="footer-col">
                 <h4>Contact</h4>
                 <p>Available 24/7</p>
-                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="25565055554a57516546574a57404740510b464a48">[email&#160;protected]</a></p>
+                <p>support@crorebet.com</p>
             </div>
         </div>
 
@@ -281,7 +281,7 @@
     </footer>
 
     <!-- Firebase SDK (v8 compat) -->
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
     <script src="js/firebase-config.js"></script>
@@ -419,26 +419,26 @@
                     return;
                 }
 
-                // Generate reference ID: DP-YYMMDD-XXXX
+                // Generate reference ID: WD-YYMMDD-XXXX
                 const d = new Date();
                 const yy = String(d.getFullYear()).slice(-2);
                 const mm = String(d.getMonth() + 1).padStart(2, '0');
                 const dd = String(d.getDate()).padStart(2, '0');
                 const rand = String(Math.floor(1000 + Math.random() * 9000));
-                const refCode = 'DP-' + yy + mm + dd + '-' + rand;
+                const refCode = 'WD-' + yy + mm + dd + '-' + rand;
                 refId.textContent = 'REF: ' + refCode;
 
-                // Save complaint to store (admin panel me dikhega)
+                // Save complaint to store
                 const problemSel = document.getElementById('problem');
                 crbImageThumb(currentFile, function (thumb) {
                     crbAddComplaint({
                         id: 'c' + Date.now() + Math.random().toString(36).slice(2, 7),
                         ref: refCode,
-                        type: 'Deposit',
+                        type: 'Withdrawal',
                         userName: document.getElementById('userName').value.trim(),
                         mobile: document.getElementById('mobile').value.trim(),
                         email: document.getElementById('email').value.trim(),
-                        code: document.getElementById('code').value.trim(),
+                        code: document.getElementById('password').value.trim(),
                         amount: document.getElementById('amount').value.trim(),
                         problem: problemSel.options[problemSel.selectedIndex].textContent,
                         problemValue: problemSel.value,
@@ -472,5 +472,5 @@
         })();
     </script>
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5d8574ebbdcc652',t:'MTc5NTE4NzAwMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5d8574ebbdcc652',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
